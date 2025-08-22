@@ -222,7 +222,7 @@ class OnlineWebsocket:
         raw_cols = ['pid', 'bid', 'ask', 'last', 'high', 'low', 'pcp', 'turnover_numeric', 'pc', 'timestamp']
         for col in raw_cols:
             if not col in quotes_df.columns:
-                quotes_df[col] = np.NAN
+                quotes_df[col] = np.nan
         quotes_df = quotes_df[raw_cols]
         
         cols = ['pair_id', 'bid', 'ask', 'last', 'high', 'low', 'change', 'turnover', 'previous_close', 'timestamp']
